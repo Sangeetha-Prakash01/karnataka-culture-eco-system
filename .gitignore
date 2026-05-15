@@ -1,0 +1,53 @@
+# Node
+node_modules/
+
+# Build
+build/
+dist/
+coverage/
+.gradle/
+/app/build
+/build
+.externalNativeBuild
+/captures
+
+# IDE
+.idea/
+.navigation/
+*.iml
+.kotlin/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+*.hprof
+
+# Environment
+.env*
+!.env.example
+
+# Local config
+local.properties
+
+# APK / Bundle
+*.apk
+*.aab
+
+# Firebase
+google-services.json
+
+
+
+# Firebase secrets
+
+GoogleService-Info.plist
+
+# Keystore files
+*.jks
+*.keystore
+
+# Temporary
+tmp/
+temp/
